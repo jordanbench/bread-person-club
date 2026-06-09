@@ -2,6 +2,8 @@
 
 Premium direct-to-consumer landing page for Bread Person Club, an annual membership for new sourdough bakers who want fresh bread to become part of home.
 
+Live site: https://bread-person-club.vercel.app
+
 ## Local preview
 
 ```sh
